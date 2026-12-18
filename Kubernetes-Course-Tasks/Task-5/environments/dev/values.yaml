@@ -1,0 +1,7 @@
+app:
+  image:
+    tag: task5
+  readinessPath: /ready
+
+storage:
+  nodeName: task-3-m02
